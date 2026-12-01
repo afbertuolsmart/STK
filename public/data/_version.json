@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-25T00:42:55.468Z",
-  "updatedAtLocal": "24/11/2026, 21:42:55",
+  "updatedAt": "2026-12-01T01:04:14.331Z",
+  "updatedAtLocal": "30/11/2026, 22:04:14",
   "counts": {
-    "estoque": 914,
+    "estoque": 911,
     "estoqueeadi": 1,
-    "compras": 19,
-    "consumo": 1457,
-    "vendas": 7016,
-    "ordens": 23
+    "compras": 21,
+    "consumo": 1306,
+    "vendas": 6793,
+    "ordens": 34
   }
 }
